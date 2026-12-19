@@ -1,0 +1,260 @@
+{
+  "entities": {
+    "data_siswa": {
+      "title": "Data Siswa",
+      "description": "Master Data Siswa",
+      "type": "object",
+      "properties": {
+        "NISN": { "type": "string" },
+        "nama": { "type": "string" },
+        "kelas": { "type": "string" }
+      },
+      "required": ["NISN", "nama", "kelas"]
+    },
+    "mapel": {
+      "title": "Mata Pelajaran",
+      "description": "Master Mata Pelajaran",
+      "type": "object",
+      "properties": {
+        "namaMapel": { "type": "string" },
+        "semester": { "type": "string" },
+        "tahunAjaran": { "type": "string" }
+      },
+      "required": ["namaMapel"]
+    },
+    "jadwal": {
+      "title": "Jadwal Mengajar",
+      "type": "object",
+      "properties": {
+        "hari": { "type": "string" },
+        "jam": { "type": "string" },
+        "kelas": { "type": "string" },
+        "mapel": { "type": "string" }
+      }
+    },
+    "log_absensi": {
+      "title": "Log Absensi",
+      "type": "object",
+      "properties": {
+        "tanggal": { "type": "string" },
+        "kelas": { "type": "string" },
+        "mapel": { "type": "string" },
+        "idSiswa": { "type": "string" },
+        "namaSiswa": { "type": "string" },
+        "status": { "type": "string" },
+        "bulan": { "type": "string" },
+        "tahun": { "type": "string" },
+        "namaGuru": { "type": "string" }
+      }
+    },
+    "data_nilai": {
+      "title": "Data Nilai",
+      "type": "object",
+      "properties": {
+        "waktu": { "type": "string" },
+        "jenis": { "type": "string" },
+        "mapel": { "type": "string" },
+        "kelas": { "type": "string" },
+        "idSiswa": { "type": "string" },
+        "namaSiswa": { "type": "string" },
+        "nilai": { "type": "number" },
+        "namaGuru": { "type": "string" }
+      }
+    },
+    "jurnal_agenda": {
+      "title": "Jurnal Agenda Mengajar",
+      "type": "object",
+      "properties": {
+        "tanggal": { "type": "string" },
+        "jam": { "type": "string" },
+        "kelas": { "type": "string" },
+        "mapel": { "type": "string" },
+        "materi": { "type": "string" },
+        "status": { "type": "string" },
+        "absenSiswa": { "type": "string" },
+        "ket": { "type": "string" },
+        "namaGuru": { "type": "string" }
+      }
+    },
+    "bimbingan_wali": {
+      "title": "Catatan Bimbingan Wali",
+      "type": "object",
+      "properties": {
+        "tanggal": { "type": "string" },
+        "namaSiswa": { "type": "string" },
+        "kelas": { "type": "string" },
+        "jenis": { "type": "string" },
+        "kasus": { "type": "string" },
+        "tindakLanjut": { "type": "string" },
+        "guruWali": { "type": "string" }
+      }
+    },
+    "siswa_bimbingan": {
+      "title": "Daftar Siswa Bimbingan",
+      "type": "object",
+      "properties": {
+        "namaSiswa": { "type": "string" },
+        "kelas": { "type": "string" }
+      }
+    },
+    "tabungan": {
+      "title": "Data Tabungan Siswa",
+      "type": "object",
+      "properties": {
+        "tanggal": { "type": "string" },
+        "idSiswa": { "type": "string" },
+        "namaSiswa": { "type": "string" },
+        "kelas": { "type": "string" },
+        "jenis": { "type": "string" },
+        "nominal": { "type": "number" },
+        "keterangan": { "type": "string" }
+      }
+    },
+    "tabungan_guru": {
+      "title": "Data Tabungan Guru",
+      "type": "object",
+      "properties": {
+        "tanggal": { "type": "string" },
+        "idGuru": { "type": "string" },
+        "namaGuru": { "type": "string" },
+        "nipGuru": { "type": "string" },
+        "jenis": { "type": "string" },
+        "nominal": { "type": "number" },
+        "keterangan": { "type": "string" }
+      }
+    },
+    "kas_sekolah": {
+      "title": "Buku Kas Umum Sekolah",
+      "type": "object",
+      "properties": {
+        "tanggal": { "type": "string" },
+        "noBukti": { "type": "string" },
+        "jenis": { "type": "string" },
+        "kategori": { "type": "string" },
+        "nominal": { "type": "number" },
+        "keterangan": { "type": "string" },
+        "penanggungJawab": { "type": "string" }
+      }
+    },
+    "pengaturan": {
+      "title": "Pengaturan Aplikasi",
+      "type": "object",
+      "properties": {
+        "Nama_Guru": { "type": "string" },
+        "NIP_Guru": { "type": "string" },
+        "Pemerintah": { "type": "string" },
+        "Nama_Sekolah": { "type": "string" },
+        "Alamat_Sekolah": { "type": "string" },
+        "Nama_Kepsek": { "type": "string" },
+        "NIP_Kepsek": { "type": "string" },
+        "Tempat_Tanda_Tangan": { "type": "string" },
+        "Logo_Kiri": { "type": "string" },
+        "Logo_Kanan": { "type": "string" },
+        "Logo_Sekolah": { "type": "string" },
+        "Ttd_Kepsek": { "type": "string" },
+        "Cap_Sekolah": { "type": "string" },
+        "Kota": { "type": "string" },
+        "NPSN": { "type": "string" }
+      }
+    },
+    "users": {
+      "title": "Akun Pengguna Sistem",
+      "type": "object",
+      "properties": {
+        "username": { "type": "string" },
+        "password": { "type": "string" },
+        "nama": { "type": "string" },
+        "role": { "type": "string" }
+      }
+    },
+    "pengaturan_kelas": {
+      "title": "Pengaturan Kelas",
+      "type": "object",
+      "properties": {
+        "namaKelas": { "type": "string" },
+        "waliKelasNama": { "type": "string" }
+      }
+    },
+    "kritik_saran": {
+      "title": "Kritik dan Saran",
+      "type": "object",
+      "properties": {
+        "namaSiswa": { "type": "string" },
+        "pesan": { "type": "string" }
+      }
+    },
+    "data_guru": {
+      "title": "Data Guru",
+      "description": "Master Data Guru dan Tenaga Pendidik",
+      "type": "object",
+      "properties": {
+        "nama": { "type": "string" },
+        "nip": { "type": "string" },
+        "jabatan": { "type": "string" }
+      },
+      "required": ["nama"]
+    },
+    "log_absensi_guru": {
+      "title": "Log Absensi Guru",
+      "description": "Log Kehadiran Guru Harian",
+      "type": "object",
+      "properties": {
+        "tanggal": { "type": "string" },
+        "idGuru": { "type": "string" },
+        "namaGuru": { "type": "string" },
+        "status": { "type": "string" }
+      },
+      "required": ["tanggal", "idGuru", "namaGuru", "status"]
+    },
+    "daftar_1": {
+      "title": "Laporan Bulanan Daftar 1",
+      "description": "Rekapitulasi bulanan keadaan sekolah, murid, sarpras, dan data kepegawaian guru",
+      "type": "object",
+      "properties": {
+        "bulanTahun": { "type": "string" },
+        "namaSekolah": { "type": "string" },
+        "npsn": { "type": "string" }
+      },
+      "required": ["bulanTahun", "namaSekolah"]
+    },
+    "denah_tempat_duduk": {
+      "title": "Denah Tempat Duduk Siswa",
+      "description": "Pengaturan denah tempat duduk siswa per kelas",
+      "type": "object",
+      "properties": {
+        "kelas": { "type": "string" },
+        "rows": { "type": "number" },
+        "cols": { "type": "number" },
+        "seatMode": { "type": "string" },
+        "teacherDeskPos": { "type": "string" },
+        "seats": { "type": "object" },
+        "rotasiLabel": { "type": "string" },
+        "catatan": { "type": "string" },
+        "updatedBy": { "type": "string" }
+      },
+      "required": ["kelas", "rows", "cols", "seatMode", "seats"]
+    }
+  },
+  "firestore": {
+    "/data_siswa/{id}": { "schema": "data_siswa", "description": "Master data siswa" },
+    "/tabungan/{id}": { "schema": "tabungan", "description": "Tabungan siswa" },
+    "/tabungan_guru/{id}": { "schema": "tabungan_guru", "description": "Tabungan guru" },
+    "/kas_sekolah/{id}": { "schema": "kas_sekolah", "description": "Buku kas operasional" },
+    "/infaq/{id}": { "schema": "infaq", "description": "Pencatatan infaq sekolah" },
+    "/mapel/{id}": { "schema": "mapel", "description": "Master mata pelajaran" },
+    "/jadwal/{id}": { "schema": "jadwal", "description": "Jadwal mengajar guru" },
+    "/log_absensi/{id}": { "schema": "log_absensi", "description": "Log absensi harian" },
+    "/data_nilai/{id}": { "schema": "data_nilai", "description": "Data nilai siswa" },
+    "/jurnal_agenda/{id}": { "schema": "jurnal_agenda", "description": "Jurnal agenda mengajar" },
+    "/siswa_bimbingan/{id}": { "schema": "siswa_bimbingan", "description": "Daftar siswa bimbingan" },
+    "/bimbingan_wali/{id}": { "schema": "bimbingan_wali", "description": "Catatan bimbingan wali" },
+    "/pengaturan/{id}": { "schema": "pengaturan", "description": "Pengaturan dan kop dokumen sekolah" },
+    "/users/{id}": { "schema": "users", "description": "Akun guru dan pengelola" },
+    "/pengaturan_kelas/{id}": { "schema": "pengaturan_kelas", "description": "Pengaturan wali kelas" },
+    "/kritik_saran/{id}": { "schema": "kritik_saran", "description": "Kritik dan saran wali murid" },
+    "/data_guru/{id}": { "schema": "data_guru", "description": "Master data guru" },
+    "/log_absensi_guru/{id}": { "schema": "log_absensi_guru", "description": "Log absensi kehadiran guru" },
+    "/daftar_1/{id}": { "schema": "daftar_1", "description": "Laporan bulanan sekolah Daftar 1" },
+    "/denah_tempat_duduk/{id}": { "schema": "denah_tempat_duduk", "description": "Denah tempat duduk siswa per kelas" }
+  }
+}

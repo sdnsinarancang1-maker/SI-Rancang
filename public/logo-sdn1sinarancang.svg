@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="100%" height="100%">
+  <!-- Light Greyish Background Box matching original uploaded photo photo canvas -->
+  <rect width="600" height="600" fill="#e5e7e9" rx="12" />
+
+  <!-- Main Pentagon Emblem Body -->
+  <g transform="translate(300, 300) scale(0.85) translate(-300, -300)">
+    <!-- Pentagon Outer Dark Border -->
+    <polygon points="300,30 540,135 450,530 150,530 60,135" fill="#1b2024" stroke="#101315" stroke-width="6" stroke-linejoin="round" />
+
+    <!-- Pentagon Soft Sky Blue Fill -->
+    <polygon points="300,38 532,141 443,522 157,522 68,141" fill="#80b8e2" />
+
+    <!-- Inner White Contour Line -->
+    <polygon points="300,50 518,150 433,510 167,510 82,150" fill="none" stroke="#ffffff" stroke-width="2.5" opacity="0.7" />
+
+    <!-- Curved Text SDN 1 SINARANCANG -->
+    <path id="archTextPath" d="M 105,160 A 235,235 0 0,1 495,160" fill="none" />
+    <text font-family="Arial, 'Helvetica Neue', sans-serif" font-weight="900" font-size="37" fill="#202529" letter-spacing="2.5">
+      <textPath href="#archTextPath" startOffset="50%" text-anchor="middle">SDN 1 SINARANCANG</textPath>
+    </text>
+
+    <!-- Center Upper: Open Book and Student Figure -->
+    <g transform="translate(300, 195)">
+      <!-- Soft Grey Mortar/Basin Silhouette in background -->
+      <ellipse cx="0" cy="55" rx="140" ry="45" fill="#a4bcd0" opacity="0.6" />
+
+      <!-- Green Open Book -->
+      <path d="M -80,10 Q -40,-12 0,10 Q 40,-12 80,10 L 68,40 Q 34,18 0,35 Q -34,18 -68,40 Z" fill="#ffffff" stroke="#4db838" stroke-width="5" stroke-linejoin="round" />
+      <path d="M 0,10 L 0,35" stroke="#4db838" stroke-width="5" />
+
+      <!-- Student Silhouette with Graduation Cap -->
+      <g transform="translate(0, -10)">
+        <!-- Mortarboard Cap -->
+        <polygon points="0,-36 32,-22 0,-8 -32,-22" fill="#173b6c" stroke="#0d2342" stroke-width="2" />
+        <polygon points="0,-8 9,-3 9,4 -9,4 -9,-3" fill="#173b6c" />
+        <line x1="22" y1="-20" x2="28" y2="-3" stroke="#f2ca22" stroke-width="3" />
+
+        <!-- Student Arms and Head in V-Shape -->
+        <circle cx="0" cy="2" r="9" fill="#1c5296" />
+        <!-- Raised Arms / Stylized Body -->
+        <path d="M -26,30 C -26,14 -14,10 0,10 C 14,10 26,14 26,30 Z" fill="#1c5296" />
+        <path d="M -30,22 L -14,12 M 30,22 L 14,12" stroke="#1c5296" stroke-width="5" stroke-linecap="round" />
+      </g>
+    </g>
+
+    <!-- Red Brick Candi Bentar Gateway (Split Temple Gate) -->
+    <g fill="#8f2b1f" stroke="#1b2024" stroke-width="4">
+      <!-- Left Split Pillar -->
+      <path d="M 210,500 L 210,380 L 235,380 L 235,350 L 218,350 L 218,320 L 245,320 L 245,290 L 225,290 L 225,260 L 290,260 L 290,500 Z" />
+      <!-- Right Split Pillar -->
+      <path d="M 390,500 L 390,380 L 365,380 L 365,350 L 382,350 L 382,320 L 355,320 L 355,290 L 375,290 L 375,260 L 310,260 L 310,500 Z" />
+
+      <!-- Outer Side Wall Layers Left & Right -->
+      <path d="M 155,500 L 155,435 L 182,435 L 182,405 L 210,405 L 210,500 Z" />
+      <path d="M 445,500 L 445,435 L 418,435 L 418,405 L 390,405 L 390,500 Z" />
+
+      <!-- Brick Texture Accents -->
+      <line x1="210" y1="410" x2="290" y2="410" stroke="#f2ca22" stroke-width="2" />
+      <line x1="310" y1="410" x2="390" y2="410" stroke="#f2ca22" stroke-width="2" />
+      <line x1="210" y1="330" x2="290" y2="330" stroke="#f2ca22" stroke-width="2" />
+      <line x1="310" y1="330" x2="390" y2="330" stroke="#f2ca22" stroke-width="2" />
+    </g>
+
+    <!-- Golden Rice Stalk (Padi) Left Side -->
+    <g fill="#e3c629" stroke="#1b2024" stroke-width="1.8">
+      <path d="M 140,490 Q 100,350 190,225" fill="none" stroke="#1b2024" stroke-width="4" />
+      <circle cx="180" cy="235" r="9" />
+      <circle cx="166" cy="252" r="9" />
+      <circle cx="154" cy="275" r="9" />
+      <circle cx="145" cy="300" r="9" />
+      <circle cx="139" cy="328" r="9" />
+      <circle cx="136" cy="355" r="9" />
+      <circle cx="135" cy="382" r="9" />
+      <circle cx="136" cy="408" r="9" />
+    </g>
+
+    <!-- White Cotton Stalk (Kapas) Right Side -->
+    <g stroke="#1b2024" stroke-width="2">
+      <path d="M 460,490 Q 500,350 410,225" fill="none" stroke="#1b2024" stroke-width="4" />
+      <circle cx="420" cy="235" r="11" fill="#ffffff" />
+      <circle cx="434" cy="258" r="11" fill="#389433" />
+      <circle cx="434" cy="258" r="8" fill="#ffffff" />
+      <circle cx="446" cy="288" r="11" fill="#389433" />
+      <circle cx="446" cy="288" r="8" fill="#ffffff" />
+      <circle cx="455" cy="318" r="11" fill="#389433" />
+      <circle cx="455" cy="318" r="8" fill="#ffffff" />
+      <circle cx="460" cy="348" r="11" fill="#389433" />
+      <circle cx="460" cy="348" r="8" fill="#ffffff" />
+      <circle cx="462" cy="378" r="11" fill="#389433" />
+      <circle cx="462" cy="378" r="8" fill="#ffffff" />
+    </g>
+  </g>
+</svg>
